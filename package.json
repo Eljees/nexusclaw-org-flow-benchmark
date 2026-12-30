@@ -1,0 +1,37 @@
+{
+  "name": "@nexusclaw/org-flow-benchmark",
+  "version": "1.0.0",
+  "description": "Unified zero-dependency enterprise organizational velocity benchmark suite (FLG-21 Workflow Latency, FLG-22 Multi-Tier Approval Collapse, FLG-23 Organizational Memory Decay; 47,400 deterministic discrete-event simulations with live node:sqlite SHA-256 lineage verification).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "NexusClaw Architecture & Organizational Systems Engineering Team",
+  "homepage": "https://nexusclawhq.github.io/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/nexusclaw-org-flow-benchmark.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/run-all-benchmarks.mjs --generate-only",
+    "flg21": "node scripts/run-all-benchmarks.mjs --only flg21",
+    "flg22": "node scripts/run-all-benchmarks.mjs --only flg22",
+    "flg23": "node scripts/run-all-benchmarks.mjs --only flg23",
+    "verify-svgs": "python3 -c \"import glob, re, xml.etree.ElementTree as ET; files=sorted(glob.glob('benchmarks/*/charts/*.svg')); assert len(files)==9, f'Expected 9 SVGs, got {len(files)}'; cjk=re.compile(r'[\\u3400-\\u9fff\\uf900-\\ufaff\\u3000-\\u303f\\uff00-\\uffef]'); res=[(ET.fromstring(t := open(f, encoding='utf-8').read()), not cjk.search(t)) for f in files]; assert all(ok for _, ok in res), 'CJK detected in SVG'; print(f'Validated {len(files)} Pure-EN SVG charts as well-formed XML.')\"",
+    "test": "node scripts/run-all-benchmarks.mjs --test-only",
+    "all": "node scripts/run-all-benchmarks.mjs"
+  },
+  "keywords": [
+    "ai-native-organization",
+    "enterprise-org-os",
+    "hotl",
+    "workflow-benchmark",
+    "copilot-paradox",
+    "approval-automation",
+    "organizational-memory",
+    "system-of-action",
+    "discrete-event-simulation",
+    "nexusclaw"
+  ]
+}

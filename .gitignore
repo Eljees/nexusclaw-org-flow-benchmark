@@ -1,0 +1,20 @@
+# Generated multi-MB deterministic JSONL corpora (regenerated in ~1s via npm run generate / npm run all)
+benchmarks/*/corpus/*.jsonl
+
+# Node.js & runtime artifacts
+node_modules/
+npm-debug.log*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS & editor clutter
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/

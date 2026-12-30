@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "FLG-22: Multi-Tier Approval Queue Collapse & Manager Span-of-Control Benchmark (6,000 Deterministic Enterprise Approval Workflows)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-30",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Architecture & Organizational Systems Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 6,000-request synthetic multi-tier enterprise approval queueing benchmark (5 balanced tracks x 1,200 requests: A1 Custom Home Discount & Change grounded in a Leading Custom Home Furnishing Enterprise, A2 Medical Regional Promo & Quota grounded in a Leading Medical Device Enterprise, A3 Manufacturing ECN & Urgent Procurement, A4 B2B Quote-to-Cash Deal Desk, and A5 Cross-Border Ops Budget; approval depths 1, 2, 3, 5 tiers; seed=2026123022) paired with a zero-dependency Node.js 24 discrete-event multi-server queueing engine and disk-verified node:sqlite SHA-256 lineage ledger. Evaluates 18,000 canonical simulations (+2,100 deterministic background Copilot surge items in Model 2) across 3 operating models with strictly stable manager pools (max rho <= 0.8402): Traditional Serial OA (84.18h median, 94.59h mean, 213.17h P95, 99.24% wait share, 7.52x Tier-5 vs Tier-1 collapse, 10.72% rubber-stamping error rate, 2,671.50 manager approvals/1k), IM + Personal Copilot Surge 1.35x (142.83h median / +69.67% worse, 155.84h mean, 335.77h P95, 17.42% rubber-stamping error rate surging to 27.27% at Tier 5, 3,606.53 manager approvals/1k, conservative span shrinking to 0.68x), and NexusClaw HOTL Green-Lane + Exception-Only HITL Org-OS (0.16h median / 9.34 min green-lane, 3.25h mean / -96.56% vs OA and -97.91% vs Surge, 21.83h P95, 0.42% residual error, 146.83 manager approvals/1k / -94.50%, 92.11% manager hours saved, 3.80x conservative effective span multiplier with a 20% leadership floor / 12.68x raw capacity, 85.60% HOTL green-lane auto-clear backed by 5,136 pre-write rollback snapshots and 12,017 verified SHA-256 lineage entries), alongside 100.00% escalation compliance across all 797 irreducible human-judgment requests (13.28% across 5 named classes, 0 unauthorized auto-closures, honest 20.31h HITL executive median).",
+    "keywords": [
+      "approval queue collapse",
+      "manager span of control",
+      "HOTL green lane",
+      "exception-only HITL",
+      "rubber-stamping fatigue",
+      "copilot coordination paradox",
+      "AI-native organizational operating system",
+      "accessible ontology",
+      "discrete-event queueing simulation",
+      "SQLite SHA-256 lineage ledger",
+      "irreducible human-judgment boundary"
+    ],
+    "notes": "Corpus SHA-256: 9a51aca32e6ee4acac8dd7b2beb11c36cf5afbea12f1f02a5527bd55636c2273. Lineage Root SHA-256: 21b712f24e44104e2c6d9c9158cd854523af42697b37f1f11b6576d563ce95bf. 100% synthetic reproducible discrete-event queueing benchmark grounded in desensitized enterprise topologies; zero real customer PII or confidential telemetry. Built for mid-to-large multi-tier enterprises; small teams (<25 staff), 1-2 week POCs, or single-team prototypes are better served by lightweight builders such as Dify, Coze, or n8n."
+  }
+}

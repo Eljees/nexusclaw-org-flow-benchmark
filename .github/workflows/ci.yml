@@ -1,0 +1,53 @@
+name: Org-OS Flow Benchmarks CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-org-benchmarks:
+    name: Verify FLG-21 / FLG-22 / FLG-23 (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run full FLG-21 + FLG-22 + FLG-23 benchmark suite (47,400 simulations + 94 tests)
+        run: npm run all
+
+      - name: Validate all 9 Pure-EN SVG charts with Python ElementTree
+        run: |
+          python3 -c "
+          import glob, re, xml.etree.ElementTree as ET
+          files = sorted(glob.glob('benchmarks/*/charts/*.svg'))
+          assert len(files) == 9, f'Expected 9 SVG charts, found {len(files)}'
+          cjk_re = re.compile(r'[\u3400-\u9fff\uf900-\ufaff\u3000-\u303f\uff00-\uffef]')
+          for f in files:
+              text = open(f, encoding='utf-8').read()
+              ET.fromstring(text)
+              assert not cjk_re.search(text), f'CJK character found in {f}'
+              assert '<script' not in text.lower(), f'Forbidden script tag in {f}'
+              assert 'style=' not in text.lower(), f'Forbidden inline style in {f}'
+          print(f'Successfully validated {len(files)} Pure-EN SVG charts as clean XML.')
+          "

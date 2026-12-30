@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "FLG-23: Organizational Memory Decay & Employee Turnover Knowledge Continuity Benchmark (4,800 Deterministic 36-Month Lifecycles)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-30",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Architecture & Organizational Systems Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 4,800-lifecycle synthetic 36-month longitudinal organizational memory benchmark (4 balanced tracks x 1,200 lifecycles: M1 Custom Home Lifecycle grounded in a Leading Custom Home Furnishing Enterprise, M2 Medical Regional Account grounded in a Leading Medical Device Enterprise, M3 Industrial Equipment Service, and M4 B2B Enterprise Renewal; stratified evenly across 15%, 25%, and 35% annual employee turnover cohorts; seed=2026123023) paired with a zero-dependency Node.js v24 longitudinal simulation engine and live node:sqlite SHA-256 object-lineage ledger. Evaluates 14,400 36-month runs spanning 9,589 turnover handover events across 3 memory architectures with strict 15%->25%->35% monotonicity verified on all 6 stress metrics: IM Chat & Personal Silos (21.69% 36m fidelity, 47.70% per-exit handover evaporation, 46.11h stall/exit, 61.70d new-hire ramp, 73.44% repeat customer re-explanation, 14.82% synthetic estimated operational leakage, 144.06h/rep/yr chat archaeology), Legacy CRM Manual Forms (46.61% 36m fidelity, 37.07% per-exit evaporation, 28.78h stall/exit, 42.46d ramp, 47.77% repeat re-explanation, 9.52% synthetic leakage, 240.95h/rep/yr manual form entry tax), and NexusClaw 72-Object Living Spine (95.17% total 36m fidelity / 96.02% structured fidelity, 1.45% per-exit evaporation, 3.18h stall/exit / -93.11% vs IM & -88.96% vs CRM, 7.89d ramp / 7.82x faster vs IM & 5.38x faster vs CRM, 4.88% repeat re-explanation, 1.73% synthetic leakage / -88.31% vs IM & -81.80% vs CRM, 23.47h/rep/yr logging saving 217.48h/rep/yr vs CRM, 34,789 verified SHA-256 lineage snapshots with 0 broken links, and 722 unauthorized cross-region/PII handover probes blocked with 0 leakages), alongside an honest audit of 499 irreducible tacit human-relationship accounts (10.40% across 5 named classes, 100.00% mandatory human warm-handoff compliance, 0 cold AI takeovers, realistic 12.22h warm-handover stall and 13.84d full-trust ramp).",
+    "keywords": [
+      "organizational memory decay",
+      "employee turnover knowledge continuity",
+      "AI-native enterprise organizational operating system",
+      "System of Action",
+      "72-object living spine",
+      "HOTL autonomous workflows",
+      "longitudinal simulation benchmark",
+      "SQLite SHA-256 lineage ledger",
+      "tacit human relationship boundary",
+      "enterprise AI benchmark"
+    ],
+    "notes": "Corpus SHA-256: f005deedcc16650ea21e36d5b21e1e4d77ad6913012279417b472e4813207dd9. Lineage Root SHA-256: 10b3e41a595c20d84e933e44e00f1cc2039dbfab65f26e5851f4ef4fde3a7378. 100% synthetic, reproducible longitudinal simulation corpus; zero real customer PII or unverified confidential client ROI claims. Designed for multi-department enterprises (>25 staff); small teams (<25 staff), 1-2 week POCs, or lightweight prototypes are better served by Dify, Coze, or n8n."
+  }
+}

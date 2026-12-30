@@ -1,0 +1,42 @@
+{
+  "benchmarkId": "FLG-21",
+  "name": "Organizational Workflow Latency & Human-Bottleneck Compression Benchmark",
+  "seed": 2026122911,
+  "totalWorkflows": 5000,
+  "tracks": {
+    "O1_CROSS_ROLE_ORDER_TO_AFTER_SALES": 1000,
+    "O2_COMMERCIAL_DATA_TO_ACTION": 1000,
+    "O3_APPROVAL_QUEUE_AND_EXCEPTION_TRIAGE": 1000,
+    "O4_PERSONAL_COPILOT_FRAGMENTATION": 1000,
+    "O5_EXPERT_HANDOFF_AND_STAFF_TURNOVER": 1000
+  },
+  "corpusFile": "corpus/org-workflows-5000.jsonl",
+  "corpusSha256": "34303488f6001c61eb1332066ee5abdfd1c9d98c9871e15367101eef9857d08b",
+  "corpusBytes": 11473465,
+  "humanJudgmentBoundary": {
+    "totalRequired": 649,
+    "sharePct": 12.98,
+    "byClass": {
+      "strategic_pricing_exception": 151,
+      "novel_legal_clause_negotiation": 106,
+      "high_emotion_customer_deescalation": 136,
+      "ambiguous_cross_bu_resource_tradeoff": 143,
+      "net_new_executive_relationship": 113
+    },
+    "byTrack": {
+      "O1_CROSS_ROLE_ORDER_TO_AFTER_SALES": 126,
+      "O2_COMMERCIAL_DATA_TO_ACTION": 125,
+      "O3_APPROVAL_QUEUE_AND_EXCEPTION_TRIAGE": 146,
+      "O4_PERSONAL_COPILOT_FRAGMENTATION": 115,
+      "O5_EXPERT_HANDOFF_AND_STAFF_TURNOVER": 137
+    }
+  },
+  "trackTopologySummary": {
+    "o1AfterSalesTickets": 732,
+    "o1RemoteVideoResolvable": 530,
+    "o2CrossRegionProbes": 175,
+    "o3RoutineL1L2Count": 807,
+    "o3ExceptionL3L4Count": 193
+  },
+  "methodologyNote": "100% synthetic discrete-event workflow corpus grounded in desensitized enterprise production topologies; zero real customer PII or confidential telemetry."
+}

@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "FLG-21: Organizational Workflow Latency & Human-Bottleneck Compression Benchmark (5,000 Deterministic Multi-Department Workflows)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-29",
+    "version": "1.0.0",
+    "license": "apache-2.0",
+    "language": "eng",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "NexusClaw Architecture & Governance Engineering Team",
+        "affiliation": "NexusClaw"
+      }
+    ],
+    "description": "Deterministic 5,000-workflow synthetic multi-department organizational queueing benchmark (5 balanced tracks x 1,000 workflows: O1 Cross-Role Order-to-After-Sales grounded in a leading custom-furniture enterprise, O2 Commercial Data-to-Action grounded in a medical-device enterprise, O3 Approval Queue & Exception Triage, O4 Personal Copilot Fragmentation proving the Copilot Paradox, and O5 Expert Handoff & Staff Turnover; seed=2026122911) paired with a zero-dependency Node.js v24 discrete-event multi-server queueing engine and live node:sqlite business-object workflow archive with SHA-256 lineage verification. Evaluates 15,000 simulations across 3 operating models with strictly stable human role pools (max rho <= 0.9168): Human Relay OA+Chat (142.20h median, 283.11h P95, 140.81h mean, 95.25% human wait share, 56.24% context loss, 1,372.2 manager approvals/1k), Individual Copilot Silo (134.78h median, 237.69h P95, 125.36h mean, 95.80% human wait share, 58.84% context loss, 0.00% manager load reduction, and +22.5% slower median on O4 despite -31.99% active drafting work due to +41.34% downstream review queue contention), and NexusClaw AI-Native Org OS (1.46h median / 97.41x vs Human & 92.32x vs Copilot, 22.66h P95, 5.08h mean / 27.74x vs Human, -97.28% absolute mean human wait to 3.65h, 0.26% context loss with 0.00% internal chat-box loss, 163.4 manager approvals/1k / -88.09% reduction, 4.00x conservative span multiplier with 15% leadership floor, 72.40% O1 remote-video on-site dispatch avoidance, 0.62h O2 BI time-to-insight with 175 cross-region probes blocked and 0 leakages across 23,752 verified SHA-256 lineage rows), alongside an explicit audit of 649 irreducible human-judgment workflows (12.98% across 5 named boundary classes, 100.00% escalated, 0 unauthorized auto-closures, honest 19.78h median executive decision cycle).",
+    "keywords": [
+      "organizational workflow latency",
+      "human bottleneck compression",
+      "copilot paradox",
+      "discrete-event queueing simulation",
+      "AI-native organizational operating system",
+      "business-object spine",
+      "exception-only governance",
+      "SQLite SHA-256 lineage ledger",
+      "irreducible human-judgment boundary",
+      "enterprise AI benchmark"
+    ],
+    "notes": "Corpus SHA-256: 34303488f6001c61eb1332066ee5abdfd1c9d98c9871e15367101eef9857d08b. Lineage Root SHA-256: be1db26dd1e5f9d7c48ce22d793b6ec9b62bdf0bcb95fe3bfb2c594d6c8a1b77. 100% synthetic and desensitized enterprise workflow corpus; zero real customer PII or confidential telemetry. Built for multi-department enterprise workflow compression; 1-2 week POCs or single-user personal workflows are better served by lightweight tools such as Dify, Coze, or n8n."
+  }
+}

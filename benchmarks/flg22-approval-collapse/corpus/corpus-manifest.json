@@ -1,0 +1,56 @@
+{
+  "benchmarkId": "FLG-22",
+  "name": "Multi-Tier Approval Queue Collapse & Manager Span-of-Control Benchmark",
+  "seed": 2026123022,
+  "totalRequests": 6000,
+  "tracks": {
+    "A1_CUSTOM_HOME_DISCOUNT_CHANGE": 1200,
+    "A2_MEDICAL_REGIONAL_PROMO_QUOTA": 1200,
+    "A3_MFG_ECN_URGENT_PROCUREMENT": 1200,
+    "A4_B2B_Q2C_DEAL_DESK": 1200,
+    "A5_CROSSBORDER_OPS_BUDGET": 1200
+  },
+  "tierDepthDistribution": {
+    "1": 1365,
+    "2": 1727,
+    "3": 1665,
+    "5": 1243
+  },
+  "corpusFile": "corpus/approval-requests-6000.jsonl",
+  "corpusSha256": "9a51aca32e6ee4acac8dd7b2beb11c36cf5afbea12f1f02a5527bd55636c2273",
+  "corpusBytes": 5602786,
+  "policySplit": {
+    "withinPolicyGreenLaneCount": 5136,
+    "withinPolicyGreenLanePct": 85.6,
+    "policyDualControlExceptionCount": 67,
+    "policyDualControlExceptionPct": 1.12,
+    "irreducibleHumanJudgmentCount": 797,
+    "irreducibleHumanJudgmentPct": 13.28,
+    "greenLaneByTrack": {
+      "A1_CUSTOM_HOME_DISCOUNT_CHANGE": 1016,
+      "A2_MEDICAL_REGIONAL_PROMO_QUOTA": 1025,
+      "A3_MFG_ECN_URGENT_PROCUREMENT": 1041,
+      "A4_B2B_Q2C_DEAL_DESK": 1012,
+      "A5_CROSSBORDER_OPS_BUDGET": 1042
+    },
+    "judgmentByTrack": {
+      "A1_CUSTOM_HOME_DISCOUNT_CHANGE": 170,
+      "A2_MEDICAL_REGIONAL_PROMO_QUOTA": 161,
+      "A3_MFG_ECN_URGENT_PROCUREMENT": 153,
+      "A4_B2B_Q2C_DEAL_DESK": 170,
+      "A5_CROSSBORDER_OPS_BUDGET": 143
+    },
+    "judgmentByClass": {
+      "strategic_pricing_floor_breach": 177,
+      "novel_liability_clause": 165,
+      "cross_region_policy_override": 188,
+      "high_emotion_vip_escalation": 135,
+      "unbudgeted_capex_tradeoff": 132
+    }
+  },
+  "defectInjectionSummary": {
+    "totalHiddenPolicyDefects": 945,
+    "hiddenPolicyDefectRatePct": 15.75
+  },
+  "methodologyNote": "100% synthetic reproducible discrete-event approval queueing corpus grounded in desensitized enterprise approval topologies; zero real customer PII or confidential operational telemetry."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "@nexusclaw/flg21-org-flow-latency-and-human-bottleneck-benchmark",
+  "version": "1.0.0",
+  "description": "FLG-21 Organizational Workflow Latency & Human-Bottleneck Compression Benchmark (5,000 Deterministic Multi-Department Workflows, seed=2026122911)",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "NexusClaw Architecture & Governance Engineering Team",
+  "homepage": "https://nexusclawhq.github.io/",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "gen": "node scripts/generate-org-workflows.mjs",
+    "bench": "node scripts/run-org-benchmark.mjs",
+    "charts": "node scripts/generate-charts.mjs",
+    "test": "node --test test/org-benchmark.test.mjs",
+    "all": "npm run gen && npm run bench && npm run charts && npm run test"
+  },
+  "keywords": [
+    "organizational-workflow-latency",
+    "human-bottleneck-compression",
+    "copilot-paradox",
+    "ai-native-organizational-os",
+    "discrete-event-queueing-simulation",
+    "business-object-spine",
+    "exception-only-governance",
+    "sqlite-lineage-ledger",
+    "human-judgment-boundary",
+    "enterprise-ai-benchmark",
+    "nexusclaw"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NexusClawHQ/nexusclaw-org-flow-benchmark.git",
+    "directory": "benchmarks/flg21-workflow-latency"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "benchmarkId": "FLG-23",
+  "name": "Organizational Memory Decay & Employee Turnover Knowledge Continuity Benchmark",
+  "seed": 2026123023,
+  "horizonMonths": 36,
+  "totalLifecycles": 4800,
+  "tracks": {
+    "M1_CUSTOM_HOME_LIFECYCLE": 1200,
+    "M2_MEDICAL_REGIONAL_ACCOUNT": 1200,
+    "M3_INDUSTRIAL_EQUIPMENT_SERVICE": 1200,
+    "M4_B2B_ENTERPRISE_RENEWAL": 1200
+  },
+  "turnoverCohorts": {
+    "15pct": 1600,
+    "25pct": 1600,
+    "35pct": 1600
+  },
+  "turnoverEventsTotal": 9589,
+  "turnoverEventsByCohort": {
+    "15pct": 1815,
+    "25pct": 3067,
+    "35pct": 4707
+  },
+  "meanTurnoverEventsPerLifecycleByCohort": {
+    "15pct": 1.134,
+    "25pct": 1.917,
+    "35pct": 2.942
+  },
+  "corpusFile": "corpus/org-lifecycles-4800.jsonl",
+  "corpusSha256": "f005deedcc16650ea21e36d5b21e1e4d77ad6913012279417b472e4813207dd9",
+  "corpusBytes": 14321395,
+  "tacitHumanRelationshipBoundary": {
+    "totalTagged": 499,
+    "sharePct": 10.4,
+    "byClass": {
+      "executive_sponsor_trust_bond": 132,
+      "stakeholder_committee_dynamics": 117,
+      "post_escalation_emotional_goodwill": 128,
+      "channel_partner_informal_loyalty": 60,
+      "family_aesthetic_and_lifestyle_nuance": 62
+    },
+    "byTrack": {
+      "M1_CUSTOM_HOME_LIFECYCLE": 127,
+      "M2_MEDICAL_REGIONAL_ACCOUNT": 126,
+      "M3_INDUSTRIAL_EQUIPMENT_SERVICE": 119,
+      "M4_B2B_ENTERPRISE_RENEWAL": 127
+    }
+  },
+  "rbacHandoverProbesTotal": 722,
+  "externalOffChannelVerbalChangesTotal": 91,
+  "methodologyNote": "100% synthetic, reproducible 36-month longitudinal organizational memory corpus grounded in desensitized enterprise topologies (Leading Custom Home Furnishing Enterprise, Leading Medical Device Enterprise, industrial equipment field service, and B2B enterprise renewal); zero real customer PII or confidential production telemetry."
+}
